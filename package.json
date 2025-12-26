@@ -1,5 +1,13 @@
 {
+  "name": "ussd-banking-starter",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test:ussd": "node scripts/test-ussd.js"
+  },
   "dependencies": {
+    "axios": "^1.4.0",
     "dotenv": "^17.2.3",
     "express": "^5.2.1"
   }
